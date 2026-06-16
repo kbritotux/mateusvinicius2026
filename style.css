@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F5DEB3;
+}
+nav {
+    background-color: #1C1C1C;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+    margin-right: 20px;
+}
+.link {
+    display: block;
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 27px;
+    transition: background-color 0.3s;
+}
+.link:hover {
+    background-color: #4F4F4F;
+}
+.logo img {
+    width: 125px;
+    height: 70px;
+    padding: 5px;
+}
+.container {
+    text-align: center;
+    padding-top: 63px;
+}
+.botao {
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 12px;
+    background-color: #1C1C1C;
+    padding: 14px;
+}
+.botao:hover {
+    background-color: #4F4F4F;
+}
+.container p {
+    margin-bottom: 30px;
+}
+.image {
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto; 
+}
+footer {
+    background-color: #DEB887;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+footer h5 {
+    text-align: center;
+}
+footer a {
+    position: absolute;
+    right: 20px;
+    display: flex;
+    align-items: center;
+}
+.corpo img{
+    width: 400px;
+    height: auto;
+}
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 60px 40px;
+    text-align: center;
+    justify-content: center;
+}
+.card img {
+    width: 100%;
+    height: 290px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.card {
+    background-color: #D2B48C;
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+.img img{
+    border-radius: 10px;
+    width: 400px;
+    height: auto;
+    margin: 40px;
+    margin-left: 300px;
+}
+.img {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.paragraph {
+    margin-right: 300px;
+}
+p {
+    padding: 20px;
+}
+.title {
+    margin-left: 20px;
+}
+.credito {
+    margin: 100px;
+    text-align: center;
+    size: 100px;
+    border: 2px solid black;
+    margin-bottom: 370px;
+}
